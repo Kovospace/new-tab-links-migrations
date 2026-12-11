@@ -65,7 +65,7 @@ Read the one file a question needs, from the line given — not the whole of `V1
 | `single_use_code` | `V1:104` | |
 | `refresh_token` | `V1:122` | `V16` — partial index on live tokens by `user_id` |
 | `environment` | `V1:154` | `V3` — `profile_id` (NOT NULL), `description` |
-| `link_group` | `V1:167` | `V3` — `description` |
+| `link_group` | `V1:167` | `V3` — `description`; `V21` — `mirror_id` |
 | `link_subgroup` | `V1:180` | `V3` — `description`, `default_collapsed`; `V5` — `catch_links_into_tab_group`; `V7` — `color` |
 | `link` | `V1:194` | `V19` — `favorite` |
 | `visitor_token` | `V2:24` | |
